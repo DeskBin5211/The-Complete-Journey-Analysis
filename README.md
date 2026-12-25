@@ -25,6 +25,7 @@ This measures how much people engaged with the campaign.
 Households with a history of coupon redemption should be a target of interest for future campaigns.
 
 ### Limitations:
+- Increased spending during campaigns (estimated lift) does not prove causation
 - Information about each campaign is limited, external factors may have influenced certain campaigns
 - Many campaigns overlapped; the exact impact of each campaign could not be identified through estimated lift alone
 - Sample sizes for TypeB and TypeC campaigns were too low to analyze
