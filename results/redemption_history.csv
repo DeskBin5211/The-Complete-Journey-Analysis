@@ -1,0 +1,11 @@
+"campaign","redeemed","households","households_with_history","past_redemption_rate_pct","pct_ever_redeemed_before"
+8,True,158,83,20.6,32.5
+8,False,918,429,6.1,8.6
+13,True,196,185,29.2,53.0
+13,False,881,777,6.2,12.4
+18,True,214,195,36.9,71.3
+18,False,919,823,7.2,17.0
+26,True,31,0,NULL,NULL
+26,False,301,0,NULL,NULL
+30,True,36,26,31.3,34.6
+30,False,325,212,5.7,6.1
